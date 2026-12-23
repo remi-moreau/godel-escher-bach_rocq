@@ -18,6 +18,7 @@ development includes a proof that `MU` is not a theorem of the system.
 
 > **Use of AI:** All definitions and statements are written by me, along with some proofs. Some other proofs were written with the help of AI, in which case it is clearly specified at the head of the proof.
 
+> **Warning:** The reference book for this project is the French version of the book, edited by Dunod. Formal systems name are thus the French ones, which may differ from the English ones.
 
 ## Building
 
