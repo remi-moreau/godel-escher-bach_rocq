@@ -1,2 +1,5 @@
 .lia.cache
 .vscode
+.*.aux
+*.glob
+*.vo
