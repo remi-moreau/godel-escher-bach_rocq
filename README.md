@@ -23,7 +23,7 @@ development includes a proof that `MU` is not a theorem of the system.
 ## Building
 
 The following commands install Rocq 9.2.0 and its standard library on Ubuntu
-or Debian. They assume opam 2.1 or later and a fresh opam switch:
+or Debian. It should allow you to compile each file with `rocq compile <your file path>`.
 
 ```sh
 sudo apt update
@@ -34,9 +34,6 @@ eval "$(opam env --switch=rocq-geb)"
 opam repo add rocq-released https://rocq-prover.org/opam/released
 opam update
 opam install 'rocq-core=9.2.0' rocq-prover
-
-rocq compile src/miu.v
-rocq compile src/miu_no_list.v
 ```
 
 Run the compilation commands from the repository root.
